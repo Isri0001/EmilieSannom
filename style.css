@@ -1,3 +1,6 @@
+/* ------------------------------
+   1) BASE
+--------------------------------- */
 :root{
     --white:#ffffff;
     --black:#000000;
@@ -9,6 +12,7 @@
     --space:16px;
     --radius:16px;
   
+    /* Mobile typografi */
     --h1:30px;
     --h2:15px;
     --p:12.5px;
@@ -22,45 +26,42 @@
     font-family:system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
     background:var(--white);
     color:var(--black);
+    font-size: var(--p);
   }
   
-  /* FULL WIDTH HEADER BAR */
+  /* ------------------------------
+     2) HEADER
+  --------------------------------- */
   .header{
     width:100%;
     background:var(--beige);
   }
   
-  /* INDHOLD I HEADER */
   .header-in{
     width:100%;
     padding:12px 14px;
-  
     display:flex;
     align-items:center;
     justify-content:space-between;
     gap:12px;
   }
   
-  /* logo */
   .logo img{
     height:50px;
     width:auto;
     display:block;
   }
   
-  /* nav skjult på mobil */
   .nav{
-    display:none;
+    display:none; /* mobil */
   }
   
-  /* højre side */
   .icons{
     display:flex;
     align-items:center;
     gap:10px;
   }
   
-  /* knapper */
   .menu,
   .search{
     width:36px;
@@ -80,7 +81,7 @@
     display:block;
   }
   
-  /* burger */
+  /* burger ikon */
   .burger{
     width:18px;
     height:12px;
@@ -98,20 +99,23 @@
     background:var(--black);
     border-radius:2px;
   }
-  
   .burger::before{ top:2px; }
   .burger::after{ bottom:2px; }
   
-  /* SECTION (mobile first) */
+  /* ------------------------------
+     3) LAYOUT / SECTIONS
+  --------------------------------- */
   .section{
     padding:18px 14px 24px;
     max-width:420px;
     margin:0 auto;
   }
   
-  /* HERO */
+  /* ------------------------------
+     4) HERO
+  --------------------------------- */
   .hero .title{
-    margin:0;
+    margin-top: 30px;
     font-size:35px;
     line-height:0.95;
     letter-spacing:1px;
@@ -119,16 +123,17 @@
     font-weight:200;
   }
   
-  /* SVG-billedet i hero */
   .hero_img{
     width:100%;
     height:auto;
     display:block;
     margin:0 0 14px;
-    padding-top: 20px;
+    padding-top:20px;
   }
   
-  /* CARD */
+  /* ------------------------------
+     5) CARD / TYPOGRAFI
+  --------------------------------- */
   .card{
     background:var(--beige);
     border-radius:18px;
@@ -145,14 +150,14 @@
     font-size:var(--p);
     line-height:1.45;
   }
-
+  
   .video_title{
-    padding-top: 20px;
-    color: #FF4250;
+    padding-top:20px;
+    color:var(--red);
     font-size:var(--h2);
   }
   
-  /* BUTTON */
+  /* Button */
   .btn{
     display:inline-block;
     background:var(--orange);
@@ -164,7 +169,9 @@
     font-weight:600;
   }
   
-  /* VIDEO */
+  /* ------------------------------
+     6) VIDEO
+  --------------------------------- */
   .video{
     width:100%;
     max-width:520px;
@@ -172,7 +179,7 @@
     aspect-ratio:16 / 9;
     border-radius:14px;
     overflow:hidden;
-    border: 2px solid var(--red);
+    border:2px solid var(--red);
   }
   
   .video iframe{
@@ -182,7 +189,9 @@
     display:block;
   }
   
-  /* EMILIE SECTION LAYOUT */
+  /* ------------------------------
+     7) EMILIE SECTION
+  --------------------------------- */
   .person .title{
     margin:0;
     font-size:30px;
@@ -193,22 +202,35 @@
   }
   
   .person_top{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:10px;
+    align-items:center;
+    margin-bottom:12px;
+  }
+  
+
+  .portrait{
+    width:100%;
+    height:auto;
+    display:block;
+    max-width:520px;
+    margin:0;
+  }
+  /* Emilie: layout wrapper*/
+.emilie_layout{
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 10px;              /* afstand */
-    align-items: center;
-    margin-bottom: 12px;
+    gap: 12px;
   }
   
-  .person__img{
-    width: 100%;
-    height: auto;
-    display: block;
+
+  .emilie_video{
     max-width: 520px;
-    margin: 0;            
+    margin: 0 auto;
   }
-  
-  /* Map pins */
+  /* ------------------------------
+     8) MAP / POPOVER
+  --------------------------------- */
   #map #pins g[id]{
     cursor:pointer;
   }
@@ -222,7 +244,6 @@
     filter:drop-shadow(0 3px 7px rgba(0, 0, 0, 0.45));
   }
   
-  /* Popover */
   #pininfo{
     width:320px;
     max-width:80vw;
@@ -246,7 +267,20 @@
     backdrop-filter:blur(3px);
   }
   
-  /* FOOTER */
+  /* ------------------------------
+     9)(Gem ruten...)
+  --------------------------------- */
+  .outro_text{
+    margin-top:1px;
+    margin-bottom: 50px;
+    text-align:center;
+    font-size: var(--p);
+  }
+
+  
+  /* ------------------------------
+     10) FOOTER
+  --------------------------------- */
   .footer{
     padding:14px var(--space) 20px;
     display:flex;
@@ -257,16 +291,28 @@
     background:var(--beige);
   }
   
-  /* DESKTOP */
+  /* ------------------------------
+     11) DESKTOP (900px+)
+  --------------------------------- */
   @media (min-width:900px){
-    /* centrer header-indhold på desktop */
+  
+    /* typografi */
+    :root{
+      --h1:54px;
+      --h2:22px;
+      --p:16px;
+      --btn:14px;
+      --space:18px;
+    }
+  
+    /* Header: centrér indhold */
     .header-in{
       max-width:1100px;
       margin:0 auto;
       padding:14px 22px;
     }
   
-    /* vis nav */
+    /* Nav vises */
     .nav{
       display:flex;
       align-items:center;
@@ -276,48 +322,113 @@
     .nav a{
       color:var(--black);
       text-decoration:none;
-      font-size:14px;
+      font-size:16px;
       line-height:1;
     }
   
-    /* gem burger på desktop */
-    .menu{
-      display:none;
-    }
-
-    /* hero-billedet vokser lidt */
-  .hero_img{
-    max-width: 520px;
-  }
-
+    /* Burger væk */
+    .menu{ display:none; }
   
-    /* bredere sektioner på desktop */
+    /* Sektioner: bredere + mere luft */
     .section{
-        max-width: 900px;           
-        padding:24px 22px 32px;
-      }
+      max-width:900px;
+      padding:40px 22px 44px;
+    }
   
-    /* video bliver lidt større */
+    /* Cards: mere luft */
+    .card{
+      padding:20px;
+      border-radius:20px;
+    }
+  
+    .card_title{
+      line-height:1.2;
+    }
+  
+    .card_text{
+      line-height:1.6;
+    }
+  
+    .btn{
+      padding:10px 18px;
+    }
+  
+    /* Titles større */
+    .hero .title{
+      font-size:var(--h1);
+    }
+  
+    .person .title{
+      font-size:44px;
+    }
+  
+    /* HERO: 2-kolonne layout */
+    .hero{
+      display:grid;
+      grid-template-columns:1.1fr 0.9fr;
+      gap:22px;
+      align-items:start;
+    }
+  
+    .hero .title{
+      grid-column:1 / -1;
+      margin-bottom:50px;
+      margin-top: 50px;
+    }
+  
+    .hero_img{
+      grid-column:1;
+      max-width:100%;
+      margin:0;
+      padding-top:10px;
+    }
+  
+    .hero .card{
+      grid-column:2;
+      margin-top:0;
+    }
+  
+    /* Video større */
     .video{
       max-width:640px;
     }
   
-    /* Emilie: title venstre, billede højre */
+    /* Emilie: titel venstre, billede højre */
     .person_top{
-        display: grid;
-        grid-template-columns: 340px minmax(280px, 520px);
-        justify-content: center;   /* hele blokken centreres */
-        align-items: center;
-        column-gap: 16px;          /* afstand mellem tekst og billede */
-        margin: 0 auto 16px;
-      }
-    
-      .portrait{
-        justify-self: start;       /* billedet starter ved venstre kant af sin kolonne */
-        margin: 0;
-        width: 100%;
-        max-width: 520px;
-      }
+      grid-template-columns:70px minmax(280px, 520px);
+      justify-content:center;
+      align-items:center;
+      column-gap:16px;
+      margin:0 auto 16px;
     }
   
+    .portrait{
+      justify-self:start;
+      max-width:520px;
+    }
+
+      /* Emilie-card deles i 2 på desktop */
+      .emilie_layout{
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+        column-gap: 22px;
+      }
+      
+      .emilie_video{
+        max-width: 100%;
+        margin: 0;
+      }
+
+      #map{
+        max-width: 1000px;  
+        height: 500px;       
+      }
+    
+      #map svg{
+        height: 100%;
+        width: 100%;
+        object-fit: contain;
+      }
+      
+    }
   

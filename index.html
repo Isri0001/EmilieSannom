@@ -6,6 +6,7 @@
     <meta name="robots" content="noindex" />
     <title>Assistens Kirkegården – Emilie Sannom</title>
     <link rel="stylesheet" href="style.css">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     
 </head>
 
@@ -37,9 +38,9 @@
       <main>
         <!-- HERO -->
         <section class="section hero">
-            <h1 class="title">ASSISTENS<br>KIRKEGÅRDEN</h1>
+            <h1 class="title">ASSISTENS KIRKEGÅRDEN</h1>
           
-            <img class="hero_img" src="assets/hero.jpg" alt="tegning af en kirke">
+            <img class="hero_img" src="assets/herony.webp" alt="tegning af en kirke">
           
             <article class="card">
               <h2 class="card_title">Et grønt åndehul fyldt med spændende fortællinger</h2>
@@ -64,28 +65,35 @@
               />
             </div>
           
-            <article class="card">
-              <h2 class="card_title">Stunt, stjernestatus og et tragisk fald</h2>
-              <p class="card_text">
-                Emilie Sannom var Danmarks mest berømte stuntkvinde i 1920’erne - og den, der tog de farligste chancer. Hun lavede sine egne stunts, medvirkede i omkring 85 film og blev et ikon i stumfilmens tid. I 1931 endte hendes karriere i en tragisk ulykke under et faldskærmsstunt, og i dag kan du besøge hendes grav på Assistens.
-              </p>
-              <h2 class="video_title">Mere om Emilie Sannom:</h2>
-          
-              <div class="video">
-                <iframe
-                  src="https://www.youtube.com/embed/IbzC-CF6QzU"
-                  title="YouTube video"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  allowfullscreen>
-                </iframe>
-              </div>
-            </article>
+            <article class="card emilie_card">
+                <div class="emilie_layout">
+              
+                  <div class="emilie_text">
+                    <h2 class="card_title">Stunt, stjernestatus og et tragisk fald</h2>
+                    <p class="card_text">
+                      Emilie Sannom var Danmarks mest berømte stuntkvinde i 1920’erne - og den, der tog de farligste chancer. Hun lavede sine egne stunts, medvirkede i omkring 85 film og blev et ikon i stumfilmens tid. I 1931 endte hendes karriere i en tragisk ulykke under et faldskærmsstunt, og i dag kan du besøge hendes grav på Assistens.
+                    </p>
+                  </div>
+              
+                  <div class="video emilie_video">
+                    <iframe
+                      src="https://www.youtube.com/embed/zEGhK2FJVZ8"
+                      title="YouTube video"
+                      referrerpolicy="strict-origin-when-cross-origin"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      allowfullscreen>
+                    </iframe>
+                  </div>
+              
+                </div>
+              </article>
           </section>
 
 
 <!-- Interaktivt kort -->
         <section class="section map-section" id="ruter">
-            <h3 class="section_title">Følg ruten og find Emilie Sannom</h3>
+            <h3 class="section_title">Find vejen her:</h3>
+            <p>Følg ruten og find historien dér, hvor den ender.</p>
             <div id="map"></div>
           </section>
 
@@ -95,7 +103,11 @@
             <p id="pinText">Tekst...</p>
           </article>
 
-    </main>
+            <p class="outro_text">
+              Gem ruten og tag turen, næste gang du er på Nørrebro. <br>God fornøjelse!
+            </p>
+    
+            </main>
 
         <footer class="footer">
             <div>
@@ -104,8 +116,9 @@
               <p >Mail: info@assistens.dk</p>
             </div>
         
+        
             <div>
-              <p >Adresse</p>
+              <p >Adresse:</p>
               <p >Kapelvej 2, 2200 Nørrebro</p>
               <a class="logo" href="/">
                 <img src="assets/logo.svg" alt="Assistens">
